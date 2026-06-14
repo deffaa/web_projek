@@ -1,10 +1,10 @@
-# 👥 Sistem Manajemen Data Warga Setempat
+# Sistem Manajemen Data Warga Setempat
 
 Aplikasi web sederhana untuk melakukan manajemen data kependudukan warga (CRUD), dilengkapi dengan fitur unggah lampiran berkas (*multiple files upload*), tanda tangan digital (*digital signature canvas*), pencarian langsung (*live search*), serta ekspor data laporan ke format Excel dan PDF.
 
 ---
 
-## 🚀 Fitur Utama
+## Fitur Utama
 * **Sistem Autentikasi Secure Session:** Proteksi halaman dashboard menggunakan login admin berbasis data terenkripsi di database MySQL.
 * **Manajemen Data Warga (CRUD):** Tambah, lihat, ubah, dan hapus data NIK serta Nama Warga secara permanen dari database.
 * **Multiple Files Upload:** Mengunggah dan menautkan banyak berkas lampiran sekaligus untuk setiap warga.
