@@ -17,7 +17,6 @@ Aplikasi web sederhana untuk melakukan manajemen data kependudukan warga (CRUD),
 ## 📂 Struktur Folder Proyek
 ```text
 WEB_PROJEK/
-├── uploads/             # Folder penyimpanan berkas warga yang diunggah
 ├── data_warga.sql      # File backup / struktur database mentah MySQL
 ├── index.php           # Halaman utama (Form Login & Dashboard Utama)
 ├── koneksi.php         # Konfigurasi koneksi ke server MySQL Database
